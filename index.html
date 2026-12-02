@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minijuego Scooby-Doo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+    <header class="portada">
+        <img src="img/la%20pandilla%20.jpg" alt="La pandilla de Scooby-Doo">
+        <div class="portada-texto">
+            <p>Una aventura interactiva</p>
+            <h1>MINIJUEGO SCOOBY-DOO</h1>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PROCESO DE PRODUCCIÓN -->
+        <section class="proceso container seccion">
+            <h2>¿Cómo creamos nuestro juego?</h2>
+
+            <p>
+                Nuestro proyecto consiste en crear una aventura interactiva
+                inspirada en Scooby-Doo. Para realizarlo, diseñamos una historia
+                en la que el jugador puede tomar decisiones, recorrer distintos
+                escenarios y descubrir pistas para resolver un misterio.
+            </p>
+
+            <p>Durante la producción trabajamos en:</p>
+
+            <ul>
+                <li>La creación de la historia y sus diferentes caminos.</li>
+                <li>La búsqueda y preparación de imágenes de los personajes.</li>
+                <li>La animación de los personajes mediante sprites.</li>
+                <li>La programación de las decisiones y los diálogos.</li>
+                <li>La creación de escenarios y elementos interactivos.</li>
+            </ul>
+        </section>
+
+        <!-- PERSONAJES -->
+        <section class="personajes container seccion">
+            <h2>Los personajes</h2>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-6 col-md-4">
+                    <div class="tarjeta-personaje">
+                        <div class="imagen-personaje">
+                            <img src="img/scoby1.png" alt="Scooby-Doo">
+                        </div>
+                        <h3>Scooby-Doo</h3>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <div class="tarjeta-personaje">
+                        <div class="imagen-personaje">
+                            <img src="img/shagy1.png" alt="Shaggy">
+                        </div>
+                        <h3>Shaggy</h3>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <div class="tarjeta-personaje">
+                        <div class="imagen-personaje">
+                            <img src="img/velma1.png" alt="Velma">
+                        </div>
+                        <h3>Velma</h3>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <div class="tarjeta-personaje">
+                        <div class="imagen-personaje">
+                            <img src="img/fred1.png" alt="Fred">
+                        </div>
+                        <h3>Fred</h3>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <div class="tarjeta-personaje">
+                        <div class="imagen-personaje">
+                            <img src="img/daphne2.png" alt="Daphne">
+                        </div>
+                        <h3>Daphne</h3>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HISTORIA -->
+        <section class="historia seccion">
+            <div class="container">
+                <h2>La historia</h2>
+
+                <p>
+                    La pandilla se encuentra en una feria cuando Fred y Daphne
+                    les cuentan que hay un asesino suelto. A partir de ese momento,
+                    deciden investigar y descubrir quién está detrás de lo ocurrido.
+                    Para comenzar la búsqueda, deberán tomar una decisión: elegir
+                    entre dirigirse a una misteriosa cabaña o adentrarse en un bosque.
+                    Cada camino los llevará a una aventura diferente.
+                </p>
+
+                <div class="row g-4 mt-3">
+
+                    <div class="col-md-4">
+                        <div class="escenario">
+                            <img src="img/fondoferia.png" alt="La feria">
+                            <h3>La feria</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="escenario">
+                            <img src="img/bosque.png" alt="El bosque">
+                            <h3>El bosque</h3>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="escenario">
+                            <img src="img/cabana.png" alt="La cabaña">
+                            <h3>La cabaña</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HTML Y CSS -->
+        <section class="codigo container seccion">
+            <h2>¿Cómo está hecha nuestra página?</h2>
+
+            <p>
+                Para crear esta página utilizamos HTML y CSS.
+                HTML organiza el contenido, como los títulos, textos e imágenes.
+                CSS se encarga del diseño visual, los colores, los tamaños
+                y la distribución de los elementos.
+            </p>
+        </section>
+
+        <!-- CONCEPTOS DE PROGRAMACIÓN -->
+        <section class="conceptos container seccion">
+            <h2>Algunos conceptos de programación</h2>
+
+            <div class="concepto">
+                <h3>Sprites y animación</h3>
+
+                <pre><code>indiceshagy = floor(tiempo) % 9;
+image(imagenesdeshagy[indiceshagy], posicionx, 250, 150, 200);</code></pre>
+
+                <p>
+                    Utilizamos sprites, que son distintas imágenes de un mismo
+                    personaje. Al ir cambiando rápidamente las imágenes,
+                    conseguimos crear la sensación de movimiento y hacer
+                    que los personajes parezcan caminar.
+                </p>
+            </div>
+
+            <div class="concepto">
+                <h3>El ciclo for</h3>
+
+                <pre><code>for (let i = 0; i < 9; i++) {
+    imagenesdeshagy[i] = loadImage(
+        'assets/shagy' + (i + 1) + '.png'
+    );
+}</code></pre>
+
+                <p>
+                    El ciclo for permite repetir una instrucción varias veces.
+                    En este caso, lo utilizamos para cargar las nueve imágenes
+                    de Shaggy sin tener que escribir cada instrucción por separado.
+                </p>
+            </div>
+        </section>
+
+        <!-- PRIMER JUEGO: SPRITES -->
+        <section class="juego container seccion">
+            <h2>¡Jugá nuestra primera aventura!</h2>
+
+            <p>
+                En esta primera parte, acompañamos a la pandilla de Scooby-Doo
+                en una aventura en la feria. Fred y Daphne les cuentan que hay
+                un asesino suelto y deberán decidir cómo comenzar la investigación.
+            </p>
+
+            <button
+                type="button"
+                class="boton-aventura"
+                data-sketch="tpfinalparte1/index.html"
+                data-title="Aventura en la feria">
+                ENTRAR A LA AVENTURA
+            </button>
+        </section>
+
+        <!-- SEGUNDO JUEGO: INVESTIGACIÓN EN LA CABAÑA -->
+        <section class="investigacion seccion">
+            <div class="container">
+                <h2>La investigación en la cabaña</h2>
+
+                <p>
+                    Después de elegir el camino de la cabaña, la pandilla llega
+                    al interior del lugar para investigar. Allí deberán explorar
+                    el escenario y encontrar diferentes objetos que pueden servir
+                    como pistas para resolver el misterio.
+                </p>
+
+                <div class="cabana">
+                    <img src="img/interiorcabana.jpg" alt="Interior de la cabaña">
+                </div>
+
+                <h3>La búsqueda de pistas</h3>
+
+                <p>
+                    Durante la investigación, el jugador deberá encontrar seis
+                    objetos escondidos en la cabaña. Cada uno forma parte de
+                    la búsqueda y ayuda a avanzar en la historia.
+                </p>
+
+                <div class="row g-4 objetos">
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/botas.png" alt="Botas">
+                            </div>
+                            <h4>Botas</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/cuchillo.png" alt="Cuchillo">
+                            </div>
+                            <h4>Cuchillo</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/trampa.png" alt="Trampa">
+                            </div>
+                            <h4>Trampa</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/guantes.png" alt="Guantes">
+                            </div>
+                            <h4>Guantes</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/peluca.png" alt="Peluca">
+                            </div>
+                            <h4>Peluca</h4>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <div class="tarjeta-objeto">
+                            <div class="imagen-objeto">
+                                <img src="img/fotos.png" alt="Fotografías">
+                            </div>
+                            <h4>Fotografías</h4>
+                        </div>
+                    </div>
+
+                </div>
+
+                <h3 class="titulo-finales">Los finales de la investigación</h3>
+
+                <p>
+                    Una vez que el jugador encuentra las pistas y avanza en
+                    la investigación, llega el momento de tomar decisiones
+                    que pueden cambiar el desenlace de la historia.
+                    Así, la aventura puede terminar de diferentes maneras.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- BIBLIOTECA SKETCH-DIALOG -->
+    <script src="https://cdn.jsdelivr.net/gh/entorno3/sketch-dialog@2.0.0/sketch-dialog.js"></script>
+
+</body>
+</html>

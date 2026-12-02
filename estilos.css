@@ -1,0 +1,405 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #20152e;
+    color: #f5f0fa;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+.seccion {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+h2 {
+    color: #f5a623;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+p,
+li {
+    font-size: 17px;
+}
+
+
+/* PORTADA */
+.portada {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #130d1c;
+}
+
+.portada img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.55;
+}
+
+.portada-texto {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+
+.portada-texto p {
+    color: #8ed1c6;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.portada h1 {
+    color: white;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 900;
+    text-shadow: 3px 3px 8px #000;
+}
+
+
+/* PROCESO DE PRODUCCIÓN */
+.proceso {
+    max-width: 950px;
+}
+
+.proceso p {
+    margin-bottom: 18px;
+}
+
+.proceso ul {
+    background-color: #302044;
+    border-left: 5px solid #8ed1c6;
+    border-radius: 10px;
+    padding: 22px 25px 22px 45px;
+    margin-top: 20px;
+}
+
+.proceso li {
+    padding: 5px 0;
+}
+
+
+/* PERSONAJES */
+.tarjeta-personaje {
+    height: 100%;
+    min-height: 300px;
+    padding: 18px;
+    background-color: #302044;
+    border: 1px solid #49345e;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tarjeta-personaje:hover {
+    transform: translateY(-6px);
+    border-color: #f5a623;
+}
+
+.imagen-personaje {
+    height: 235px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.imagen-personaje img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.tarjeta-personaje h3 {
+    color: #f5a623;
+    margin: 15px 0 0;
+}
+
+
+/* HISTORIA */
+.historia {
+    background-color: #302044;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.historia .container {
+    max-width: 1100px;
+}
+
+.historia > .container > p {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.escenario {
+    height: 100%;
+    overflow: hidden;
+    background-color: #20152e;
+    border-radius: 15px;
+    border: 1px solid #49345e;
+    text-align: center;
+    transition: transform 0.25s ease;
+}
+
+.escenario:hover {
+    transform: translateY(-5px);
+}
+
+.escenario img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.escenario h3 {
+    color: #8ed1c6;
+    padding: 18px 10px;
+    margin: 0;
+}
+
+
+/* HTML Y CSS */
+.codigo {
+    max-width: 950px;
+    text-align: center;
+}
+
+
+/* CONCEPTOS DE PROGRAMACIÓN */
+.conceptos {
+    max-width: 1000px;
+}
+
+.concepto {
+    background-color: #302044;
+    border: 1px solid #49345e;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.concepto h3 {
+    color: #8ed1c6;
+    margin-bottom: 20px;
+}
+
+.concepto pre {
+    background-color: #171020;
+    color: #f5d58b;
+    border-radius: 10px;
+    padding: 20px;
+    overflow-x: auto;
+    text-align: left;
+    white-space: pre;
+}
+
+.concepto code {
+    font-family: Consolas, monospace;
+    font-size: 15px;
+}
+
+.concepto p {
+    margin: 15px 0 0;
+}
+
+
+/* INVESTIGACIÓN EN LA CABAÑA */
+.investigacion {
+    background-color: #302044;
+    text-align: center;
+}
+
+.investigacion > .container {
+    max-width: 1100px;
+}
+
+.investigacion > .container > p {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.investigacion h3 {
+    color: #8ed1c6;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+
+/* IMAGEN GRANDE DE LA CABAÑA */
+.cabana {
+    margin: 35px auto;
+}
+
+.cabana img {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 2px solid #49345e;
+}
+
+
+/* TARJETAS DE LAS PISTAS */
+.objetos {
+    margin-top: 25px;
+}
+
+.tarjeta-objeto {
+    height: 100%;
+    padding: 15px;
+    background-color: #20152e;
+    border: 1px solid #49345e;
+    border-radius: 15px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tarjeta-objeto:hover {
+    transform: translateY(-5px);
+    border-color: #f5a623;
+}
+
+.imagen-objeto {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #302044;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.imagen-objeto img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.tarjeta-objeto h4 {
+    color: #f5a623;
+    font-size: 19px;
+    margin: 15px 0 0;
+}
+
+.investigacion .titulo-finales {
+    margin-top: 55px;
+}
+
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 576px) {
+
+    .portada {
+        height: 280px;
+    }
+
+    .portada-texto p {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .seccion {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .imagen-personaje {
+        height: 170px;
+    }
+
+    .tarjeta-personaje {
+        min-height: 235px;
+        padding: 10px;
+    }
+
+    .tarjeta-personaje h3 {
+        font-size: 18px;
+    }
+
+    .escenario img {
+        height: 190px;
+    }
+
+    .concepto {
+        padding: 17px;
+    }
+
+    .concepto pre {
+        padding: 12px;
+    }
+
+    .concepto code {
+        font-size: 12px;
+    }
+
+    .imagen-objeto {
+        height: 140px;
+    }
+}
+
+/* PRIMER JUEGO: SPRITES */
+.juego {
+    text-align: center;
+}
+
+.juego p {
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.marco-juego {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 3px solid #8ed1c6;
+    border-radius: 15px;
+    background-color: #171020;
+}
+
+.marco-juego iframe {
+    display: block;
+    width: 100%;
+    height: 600px;
+    border: none;
+}
+
+@media (max-width: 576px) {
+    .marco-juego iframe {
+        height: 450px;
+    }
+}
